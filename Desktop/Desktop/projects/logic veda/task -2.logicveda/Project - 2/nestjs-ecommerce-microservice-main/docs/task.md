@@ -1,0 +1,4 @@
+- [x] Hide "Orders" Navigation Tab for `USER` role in `Navbar.tsx`
+- [x] Implement UI Hardening in `OrderManagement.tsx` (disable polling/API calls for `USER`, render "Restricted Access" screen)
+- [x] Hide "Saga Transaction Auditor" component for `SELLER` role in `OrderManagement.tsx`
+- [x] Verify frontend role constraints and check console for error/warning occurrences

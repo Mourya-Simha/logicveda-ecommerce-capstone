@@ -1,0 +1,12 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: orders-microservice-service
+spec:
+  type: ClusterIP
+  selector:
+    app: orders-microservice
+  ports:
+    - protocol: TCP
+      port: 3040
+      targetPort: 3040
